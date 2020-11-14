@@ -62,7 +62,7 @@ The `index.html` page looks as follows:
    var bf = require('./src/BrainFucker.js');
    const helloworld = "+[-[<<[+[--->]-[<<<]]]>>>-]>-.---.>..>.<<<<-.<+.>>>>>.>.<<.<-.";
 
-   brainfucker.exec(helloworld, (e, o) => {
+   bf.exec(helloworld, (e, o) => {
     document.write(o);
    });
 </script></h1>
