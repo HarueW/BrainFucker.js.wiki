@@ -1,2 +1,0 @@
-# Available Pages
-* Intro
